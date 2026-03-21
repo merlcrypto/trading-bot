@@ -1,7 +1,6 @@
 flask
-requests
-gunicorn
 pandas
 numpy
 python-binance
 ta
+gunicorn
